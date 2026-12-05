@@ -6,12 +6,10 @@
 - Pas de minification pour conserver un code lisible
 
 ## Fichiers actuels
-| Fichier | Rôle |
-|---|---|
-| `gerer-navigation.js` | surlignage de l'onglet, du menu et du sous-menu actifs d'après l'URL |
-| `gerer-spotlight.js` | aide contextuelle : clic sur un mot `.mot-spotlight` → mise en évidence de la zone (table `ZONES` : `onglets`, `menu`, `section-article`, `aside-connexes`) |
-| `planDesquisse.js`, `esquisseCylindreExtrusion.js`, `fonctionCylindreExtrusion.js` | interactions liées aux animations d'articles |
-| `winkPlayer.js` | lecteur des animations Wink, bibliothèque tierce à ne pas modifier |
+- `gerer-navigation.js` : surlignage de l'onglet, du menu et du sous-menu actifs d'après l'URL.
+- `gerer-spotlight.js` : aide contextuelle : clic sur un mot `.mot-spotlight` → mise en évidence de la zone (table `ZONES` : `onglets`, `menu`, `section-article`, `aside-connexes`).
+- `planDesquisse.js`, `esquisseCylindreExtrusion.js`, `fonctionCylindreExtrusion.js` : interactions liées aux animations d'articles.
+- `winkPlayer.js` : lecteur des animations Wink, bibliothèque tierce à ne pas modifier.
 
 ## Règles d'usage
 - Aucune génération de contenu d'article en JS : le texte vient de Twig
