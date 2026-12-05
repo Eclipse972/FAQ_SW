@@ -3,7 +3,7 @@
 Constat: c'est toujours les mêmes questions qui reviennent sans cesse. Je perds un temps fou à répondre à ces questions plusieurs fois dans une même séance.
 Je veux donc rassembler et organiser toutes mes réponses sur un site.
 
-Adresse : seache.fr
+Adresse : faq-solidworks.seache.fr
 Dépôt : https://github.com/Eclipse972/FAQ_SW
 
 Stack : PHP 8, Slim 4, Twig, JavaScript sans framework.
